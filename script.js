@@ -32,12 +32,13 @@
       .replace(/>/g, "&gt;");
   }
 
-  // Where every "join LINE" button points. Once the sign-up form is live,
-  // people who haven't registered on this device go to the form first.
+  // Where every "join LINE" button points: always the sign-up form first.
+  // The LINE link and QR are only shown on join.html after the form is sent
+  // (or straight away to someone who has already registered on this device).
   function lineHref() {
     var done = false;
     try { done = !!localStorage.getItem("awign_jp_registered"); } catch (e) {}
-    return CONFIG.FORM_ENDPOINT && !done ? "join.html" : CONFIG.COMMUNITY_URL;
+    return done ? CONFIG.COMMUNITY_URL : "join.html";
   }
   function lineAttrs() {
     var href = lineHref();

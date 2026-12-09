@@ -58,3 +58,22 @@
 [data-lang].on {
   display: block;
 }
+/* Formal article layout (Dec 2026) */
+.legal ol {
+  margin: 16px 0 0;
+  padding-left: 26px;
+  color: var(--tx-2);
+}
+.legal ol > li::marker { color: var(--tx-3); font-variant-numeric: tabular-nums; }
+.legal ol ul { margin-top: 10px; }
+.legal li li { margin-top: 8px; font-size: 16px; }
+.legal h2.chap {
+  margin-top: clamp(56px, 7vw, 76px);
+  padding-top: 18px;
+  border-top: 1px solid var(--line-2);
+  font-size: clamp(16px, 1.8vw, 18px);
+  letter-spacing: 0.04em;
+  color: var(--brand-2);
+}
+.legal h2.chap + h2 { margin-top: 18px; }
+.legal .meta + p { margin-top: 28px; }
