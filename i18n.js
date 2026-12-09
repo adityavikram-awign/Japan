@@ -348,7 +348,7 @@ const CONFIG = {
   /* Registration form (join.html) → Google Sheet via Apps Script.
      Paste the Web App URL ending in /exec. Every LINE button opens join.html
      first; while this is blank join.html runs in preview mode (nothing saved). */
-  FORM_ENDPOINT: "https://script.google.com/macros/s/AKfycbz76hyct9458Rf28lbhWoZ7kxBAlypl05sekKEtfYEKXlzIVyrD0lEQEgnHDstt4T30/exec",
+  FORM_ENDPOINT: "https://script.google.com/macros/s/AKfycbwcQOiuLPpsVXaKkQGz8yIK5h8YlZTpVQdl0n_RlauSf2m3gSwvtR15ZQWzSVBCptiy/exec",
   CONTACT_EMAIL: "aditya.vikram@awign.com",
   CONTACT_PHONE: "+91 85819 54010",
 
